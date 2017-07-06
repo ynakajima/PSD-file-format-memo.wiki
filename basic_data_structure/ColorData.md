@@ -29,6 +29,18 @@ Photoshopファイルフォーマット中にて汎用的に利用されるカ�
 * `6`: 東洋インキ（Toyo 88）
 * `10`: HKS colors
 
+## 例
+
+### RGB で R=100% G=0% B=0%
+| RGB | 65535 | 0 | 0 | 未使用（0） |
+|-----|-------:|---:|---:|-----------:|
+| 0x0001 | 0xffff | 0x0000 | 0x0000 | 0x0000 |
+
+### CMYK で C=100% M=0% Y=0% K=0%
+| CMYK | 0 | 65535 | 65535 | 65535 |
+|-----|-------:|---:|---:|-----------:|
+| 0x0002 | 0x0000 | 0xffff | 0xffff | 0xffff |
+
 ## 参考
 
 * [Adobe Photoshop File Formats Specification #Color structure](http://www.adobe.com/devnet-apps/photoshop/fileformatashtml/#50577411_31265)
