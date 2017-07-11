@@ -37,7 +37,9 @@ Photoshopファイルフォーマットの各セクション内で共通に使�
 * [[ユニコード文字列（Unicode String）|UnicodeString]]：ユニコードの文字列を表現するデータ構造。
 * [[パスカル文字列（Pascal String）|PascalString]]：Pascal言語であつかわれる文字列の形式。
 * [[ディスクリプタ（Descriptor）|Descriptor]]：Photoshopファイルフォーマット中で汎用的に使用されるデータ形式。リスト、整数、浮動小数点数、文字列、列挙型、真偽値、参照、生データなどの各種データを柔軟に取り扱うことができる。
-* [[カラーデータ（Color）|ColorData]]：Photoshopファイルフォーマット中で利用されるカラーデータ構造。色空間情報と実際のカラーデータから成り立つ。
+
+## Additional File Formats
+* [[カラースウォッチ|ColorSwatches]]： カラースウォッチ
 
 ## 参考資料
 * [Adobe Photoshop File Formats Specification](http://www.adobe.com/devnet-apps/photoshop/fileformatashtml/): Adobeの公式な仕様書
